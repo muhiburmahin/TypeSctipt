@@ -6,7 +6,6 @@ const first: Generic<number> = [1, 2, 3, 4];
 const second: Generic<string> = ["a", "b", "c", "d"];
 
 type makeType<a, b> = [a, b];
-
 const user1: makeType<number, number> = [2, 3];
 const user2: makeType<string, number> = ["s", 2];
 const user3: makeType<number, number> = [2, 2];

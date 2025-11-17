@@ -74,7 +74,7 @@ const canEdi = (role: userRole) => {
   return false;
 };
 
-//console.log(canEdit(userRole.Admin));
+console.log(canEdi(userRole.Admin));
 
 //asConstent
 const userRolee = {

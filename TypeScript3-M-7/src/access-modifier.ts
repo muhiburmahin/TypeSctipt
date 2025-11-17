@@ -26,8 +26,7 @@ class Sub extends BankAccount {
 const user2 = new Sub("mdmahin", 202, 200);
 const user1 = new BankAccount("mdmahin", 202, 200);
 console.log(user1);
-
-user1.add(100);
+user1.user1.add(100);
 
 console.log(user1);
 

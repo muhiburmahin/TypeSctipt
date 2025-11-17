@@ -51,6 +51,7 @@ interface Iadd {
 const add: Iadd = (num1, num2) => num1 + num2;
 
 console.log(add(3, 5));
+console.log(add(7, 5));
 
 const sub: Iadd = (num1, num2) => num1 - num2;
 
